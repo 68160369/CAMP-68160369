@@ -29,9 +29,8 @@
 <body>
 
     <div class="profile">
-        <img src="https://via.placeholder.com/120" alt="Profile">
-
-        <h2>My Name</h2>
+        
+        <h2>Satandon Prasomtong</h2>
         <p>Student</p>
 
         <hr>
