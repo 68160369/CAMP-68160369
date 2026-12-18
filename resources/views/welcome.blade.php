@@ -29,14 +29,13 @@
 <body>
 
     <div class="profile">
-        <img src="https://via.placeholder.com/120" alt="Profile">
 
-        <h2>My Name</h2>
+        <h2>Satandon Prasomtong</h2>
         <p>Student</p>
 
         <hr>
 
-        <p>Email: example@gmail.com</p>
+        <p>Email: 68160369@go.buu.ac.th</p>
         <p>Age: 20</p>
         <p>University: BUU</p>
     </div>
