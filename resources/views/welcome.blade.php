@@ -35,7 +35,7 @@
 
         <hr>
 
-        <p>Email: example@gmail.com</p>
+        <p>Email: 68160369@go.buu.ac.th</p>
         <p>Age: 20</p>
         <p>University: BUU</p>
     </div>
