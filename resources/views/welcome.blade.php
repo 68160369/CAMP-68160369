@@ -1,63 +1,31 @@
-
-<h1>Workshop #HTML - FORM</h1>
-
-<style>
-   label {
-    display: inline-block;
-    width: 120px;
-    vertical-align: middle;
-}
-
-.gender-option,
-.music-option,
-.consent-option {
-    width: auto;
-    white-space: nowrap;
-}
-
-table {
-    border-spacing: 0 3px;
-}
-
-textarea {
-    width: 135px;
-    height: 60px;
-    vertical-align: middle;
-}
-</style>
+<link rel="stylesheet" href="../../public/asset/mystyle.css">
+<div class="form-container">
+    <h1>Workshop #HTML - FORM</h1>
     <form>
         <table>
             <tr>
-                <td>
-                    <label for="username">ชื่อ</label>
-                    <input type="text" id="username" name="username">
-                </td>
+                <td><label for="username">ชื่อ</label></td>
+                <td><input type="text" id="username" name="username"></td>
             </tr>
 
             <tr>
-                <td>
-                    <label for="surname">สกุล</label>
-                    <input type="text" id="surname" name="surname">
-                </td>
+                <td><label for="surname">สกุล</label></td>
+                <td><input type="text" id="surname" name="surname"></td>
             </tr>
 
             <tr>
-                <td>
-                    <label for="birthday">วัน/เดือน/ปีเกิด</label>
-                    <input type="date" id="birthday" name="birthday">
-                </td>
+                <td><label for="birthday">วัน/เดือน/ปีเกิด</label></td>
+                <td><input type="date" id="birthday" name="birthday"></td>
             </tr>
 
             <tr>
-                <td>
-                    <label for="age">อายุ</label>
-                    <input type="number" id="age" name="age">
-                </td>
+                <td><label for="age">อายุ</label></td>
+                <td><input type="number" id="age" name="age"></td>
             </tr>
 
             <tr>
+                <td><label>เพศ</label></td>
                 <td>
-                    <label>เพศ</label>
                     <input type="radio" id="male" name="gender" value="male">
                     <label class="gender-option" for="male">ชาย</label>
 
@@ -67,22 +35,22 @@ textarea {
             </tr>
 
             <tr>
+                <td><label for="picture">รูป</label></td>
                 <td>
-                    <label for="picture">รูป</label>
                     <input type="file" id="picture" name="picture">
                 </td>
             </tr>
 
             <tr>
+                <td><label for="address">ที่อยู่</label></td>
                 <td>
-                    <label for="address">ที่อยู่</label>
                     <textarea id="address" name="address"></textarea>
                 </td>
             </tr>
 
             <tr>
+                <td><label for="Colors">สีที่ชอบ</label></td>
                 <td>
-                    <label for="Colors">สีที่ชอบ</label>
                     <select id="Colors" name="Colors">
                         <option value="red">แดง</option>
                         <option value="green">เขียว</option>
@@ -93,8 +61,8 @@ textarea {
             </tr>
 
             <tr>
+                <td><label>แนวเพลงที่ชอบ</label></td>
                 <td>
-                    <label>แนวเพลงที่ชอบ</label>
                     <input type="checkbox" id="เพื่อชีวิต" name="music_genre" value="เพื่อชีวิต">
                     <label class="music-option" for="เพื่อชีวิต">เพื่อชีวิต</label>
                     <input type="checkbox" id="ลูกทุ่ง" name="music_genre" value="ลูกทุ่ง">
@@ -115,9 +83,10 @@ textarea {
 
             <tr>
                 <td class="buttons">
-                    <input type="reset" value="Reset">
-                    <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+                <td><input type="submit" value="Submit"></td>
                 </td>
             </tr>
         </table>
     </form>
+</div>
